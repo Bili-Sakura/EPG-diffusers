@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusers-epg"
+version = "0.1.0"
+description = "Diffusers-style End-to-End Pixel-space Generative (EPG) components."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "diffusers>=0.30.1",
+    "torch",
+    "safetensors",
+    "einops",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+xformers = ["xformers"]
+
+[tool.setuptools]
+packages = []
